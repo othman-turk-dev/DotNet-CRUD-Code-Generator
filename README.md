@@ -65,7 +65,7 @@ Input format:
 ## 🛠 Technologies Used
 
 - C#
-- .NET Framework Console Application
+- .NET Framework 9.0 Console Application
 - SQL Server
 - ADO.NET
 - Object-Oriented Programming (OOP)
